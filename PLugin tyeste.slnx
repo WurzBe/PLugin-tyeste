@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/commands/">
+    <File Path="generatedriagramcommand.cs" />
+  </Folder>
+  <Folder Name="/modells/" />
+  <Folder Name="/resources/" />
+  <Folder Name="/services/" />
+  <Folder Name="/utils/" />
+  <Project Path="PLugin tyeste/PLugin tyeste.csproj" />
+</Solution>
